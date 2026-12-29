@@ -1,0 +1,1049 @@
+hello / hi — привет
+good morning — доброе утро
+good afternoon — добрый день
+good evening — добрый вечер
+good night — спокойной ночи
+goodbye / bye — до свидания / пока
+please — пожалуйста
+thank you / thanks — спасибо
+you're welcome — пожалуйста (в ответ на спасибо)
+excuse me — извините (при обращении)
+sorry — извините, простите
+yes / no — да / нет
+name — имя
+age — возраст
+friend — друг
+best friend — лучший друг
+family — семья
+mother / mummy / mum — мама
+father / daddy / dad — папа
+parents — родители
+sister — сестра
+brother — брат
+grandmother / grandma — бабушка
+grandfather / grandpa — дедушка
+grandparents — бабушка и дедушка
+aunt — тётя
+uncle — дядя
+cousin — двоюродный брат / двоюродная сестра
+baby — малыш
+boy / girl — мальчик / девочка
+man / woman — мужчина / женщина
+men / women — мужчины / женщины
+child / children — ребёнок / дети
+people — люди
+red — красный
+blue — синий, голубой
+green — зелёный
+yellow — жёлтый
+black — чёрный
+white — белый
+brown — коричневый
+orange — оранжевый
+pink — розовый
+purple — фиолетовый
+grey — серый
+dark — тёмный
+light — светлый
+one / two / three / four / five — 1 / 2 / 3 / 4 / 5
+six / seven / eight / nine / ten — 6 / 7 / 8 / 9 / 10
+eleven / twelve — 11 / 12
+thirteen / fourteen / fifteen — 13 / 14 / 15
+sixteen / seventeen / eighteen / nineteen — 16 / 17 / 18 / 19
+twenty / thirty / forty / fifty — 20 / 30 / 40 / 50
+sixty / seventy / eighty / ninety — 60 / 70 / 80 / 90
+one hundred — 100
+first / second / third — первый / второй / третий
+house — дом
+flat — квартира
+home — дом, жилище
+room — комната
+living room — гостиная
+bedroom — спальня
+kitchen — кухня
+bathroom — ванная комната
+hall — прихожая, коридор
+garden — сад
+roof — крыша
+door — дверь
+window — окно
+wall — стена
+floor — пол; этаж
+table — стол
+desk — письменный стол, парта
+chair — стул
+armchair — кресло
+sofa — диван
+bed — кровать
+lamp — лампа
+shelf — полка
+cupboard — шкаф (для посуды)
+fridge — холодильник
+cooker — плита
+mirror — зеркало
+carpet — ковёр
+picture — картина, фотография
+clock / watch — настенные часы / наручные часы
+computer — компьютер
+TV / television — телевизор
+radio — радио
+phone / telephone — телефон
+toy — игрушка
+ball — мяч
+doll — кукла
+teddy bear — плюшевый мишка
+train — поезд
+car — машина
+plane — самолёт
+boat — лодка
+bike / bicycle — велосипед
+kite — воздушный змей
+puppet — кукла-марионетка
+jack-in-the-box — попрыгунчик в коробке
+ballerina — балерина
+toy soldier — игрушечный солдатик
+present / gift — подарок
+box — коробка
+animal — животное
+pet — питомец
+dog / puppy — собака / щенок
+cat / kitten — кошка / котёнок
+mouse / mice — мышь / мыши
+rabbit / hare — кролик / заяц
+hamster — хомяк
+guinea pig — морская свинка
+tortoise / turtle — сухопутная / морская черепаха
+parrot — попугай
+bird — птица
+fish — рыба
+frog — лягушка
+horse — лошадь
+cow — корова
+sheep — овца
+pig — свинья
+goat — коза
+chicken / hen — цыплёнок / курица
+duck — утка
+lion — лев
+tiger — тигр
+bear — медведь
+elephant — слон
+monkey / chimp — обезьяна / шимпанзе
+giraffe — жираф
+zebra — зебра
+hippo — бегемот
+rhino — носорог
+crocodile — крокодил
+snake — змея
+whale — кит
+dolphin — дельфин
+seal — тюлень
+shark — акула
+lizard — ящерица
+spider — паук
+butterfly — бабочка
+ant — муравей
+bee — пчела
+body — тело
+head — голова
+hair — волосы
+face — лицо
+eye / eyes — глаз / глаза
+ear / ears — ухо / уши
+nose — нос
+mouth — рот
+tooth / teeth — зуб / зубы
+neck — шея
+shoulder — плечо
+arm — рука (от кисти до плеча)
+hand — кисть руки
+finger — палец руки
+leg — нога
+foot / feet — ступня / ступни
+toe — палец ноги
+tail — хвост
+wing — крыло
+tall — высокий
+short — низкий; короткий
+long — длинный
+big / large — большой
+small / little — маленький
+fat / plump — толстый / пухлый
+slim / thin — стройный / худой
+young — молодой
+old — старый
+pretty / beautiful — симпатичная / красивый
+ugly — некрасивый
+clever / smart — умный
+funny — смешной, забавный
+happy / sad — счастливый / грустный
+kind / angry — добрый / злой
+clothes — одежда
+T-shirt — футболка
+shirt — рубашка
+blouse — блузка
+sweater / jumper — свитер / джемпер
+jacket — куртка, пиджак
+coat — пальто
+raincoat — плащ
+jeans — джинсы
+trousers / pants — брюки
+shorts — шорты
+skirt — юбка
+dress — платье
+socks — носки
+tights — колготки
+shoes — туфли, ботинки
+boots — сапоги
+trainers — кроссовки
+sandals — сандалии
+hat — шляпа, шапка
+cap — кепка
+scarf — шарф
+gloves — перчатки
+mittens — варежки
+umbrella — зонт
+food — еда
+drink — напиток
+breakfast — завтрак
+lunch — обед (ланч)
+dinner — ужин
+bread — хлеб
+butter — сливочное масло
+cheese — сыр
+egg — яйцо
+meat — мясо
+chicken — курица (мясо)
+sausage — сосиска, колбаса
+rice — рис
+pasta — макароны
+soup — суп
+salad — салат
+sandwich — бутерброд
+burger — бургер
+pizza — пицца
+chips / French fries — картофель фри
+porridge — каша
+jam — варенье
+honey — мёд
+sugar — сахар
+salt — соль
+pepper — перец
+fruit — фрукты
+apple — яблоко
+banana — банан
+lemon — лимон
+pear — груша
+peach — персик
+plum — слива
+grapes — виноград
+strawberry — клубника
+watermelon — арбуз
+pineapple — ананас
+coconut — кокос
+mango — манго
+vegetables — овощи
+potato — картофель
+tomato — помидор
+cucumber — огурец
+carrot — морковь
+cabbage — капуста
+onion — лук
+peas — горох
+beans — бобы, фасоль
+cake — торт, пирожное
+biscuit / cookie — печенье
+chocolate — шоколад
+ice cream — мороженое
+sweets / candies — конфеты
+water — вода
+milk — молоко
+tea — чай
+coffee — кофе
+juice — сок
+lemonade — лимонад
+hungry / thirsty — голодный / испытывающий жажду
+yummy / tasty — вкусный
+yucky — невкусный
+school — школа
+classroom — классная комната
+teacher — учитель
+pupil / student — ученик
+lesson / class — урок
+break — перемена
+timetable — расписание
+subject — предмет
+English — английский язык
+Russian — русский язык
+Maths — математика
+Science — естествознание
+History — история
+Geography — география
+Art — изобразительное искусство
+Music — музыка
+PE (Physical Education) — физкультура
+IT (Information Technology) — информатика
+book — книга
+textbook — учебник
+workbook — рабочая тетрадь
+notebook / copybook — тетрадь
+pen — ручка
+pencil — карандаш
+pencil case — пенал
+rubber / eraser — ластик
+ruler — линейка
+sharpener — точилка
+school bag / backpack — портфель / рюкзак
+blackboard / whiteboard — классная доска
+chalk — мел
+glue — клей
+scissors — ножницы
+paints — краски
+brush — кисть
+weather — погода
+sun / sunny — солнце / солнечно
+rain / rainy — дождь / дождливо
+wind / windy — ветер / ветрено
+cloud / cloudy — облако / облачно
+snow / snowy — снег / снежно
+fog / foggy — туман / туманно
+hot — жарко
+warm — тепло
+cool — прохладно
+cold — холодно
+season — время года
+spring — весна
+summer — лето
+autumn / fall — осень
+winter — зима
+day — день
+week — неделя
+weekend — выходные
+Monday — понедельник
+Tuesday — вторник
+Wednesday — среда
+Thursday — четверг
+Friday — пятница
+Saturday — суббота
+Sunday — воскресенье
+month — месяц
+year — год
+January — январь
+February — февраль
+March — март
+April — апрель
+May — май
+June — июнь
+July — июль
+August — август
+September — сентябрь
+October — октябрь
+November — ноябрь
+December — декабрь
+be — быть, являться
+have / have got — иметь
+can — мочь, уметь
+like / love — нравиться / любить
+hate — ненавидеть
+want — хотеть
+need — нуждаться
+go — идти, ехать
+come — приходить
+run — бегать
+walk — гулять, идти пешком
+jump — прыгать
+swim — плавать
+fly — летать
+climb — взбираться, лазать
+dance — танцевать
+sing — петь
+play — играть
+read — читать
+write — писать
+draw / paint — рисовать
+count — считать
+listen (to) — слушать
+look (at) — смотреть (на)
+see — видеть
+watch — смотреть (ТВ, фильм)
+hear — слышать
+speak / talk — говорить, разговаривать
+say / tell — сказать / рассказать
+ask / answer — спрашивать / отвечать
+eat / drink — есть / пить
+sleep / wake up — спать / просыпаться
+get up — вставать
+wash — мыть, умываться
+clean — чистить, убирать
+cook — готовить
+open / close — открывать / закрывать
+sit / stand — сидеть / стоять
+give / take — давать / брать
+put — класть
+buy — покупать
+help — помогать
+make / do — делать, мастерить / выполнять
+live — жить
+work — работать
+study / learn — учиться / учить
+country — страна
+capital — столица
+nationality — национальность
+language — язык
+Russia / Russian — Россия / русский
+the UK (United Kingdom) / British — Великобритания / британский
+England / English — Англия / английский
+the USA / American — США / американский
+Canada / Canadian — Канада / канадский
+Australia / Australian — Австралия / австралийский
+France / French — Франция / французский
+Germany / German — Германия / немецкий
+Italy / Italian — Италия / итальянский
+Spain / Spanish — Испания / испанский
+China / Chinese — Китай / китайский
+Japan / Japanese — Япония / японский
+travel / trip / journey — путешествовать / поездка / путешествие
+holiday / vacation — отпуск, каникулы
+tourist — турист
+sightseeing — осмотр достопримечательностей
+landmark — достопримечательность
+souvenir — сувенир
+ticket — билет
+passport — паспорт
+luggage / baggage — багаж
+suitcase — чемодан
+map — карта
+guidebook — путеводитель
+hotel — отель
+campsite — кемпинг
+tent — палатка
+rucksack — рюкзак
+sunbathe — загорать
+go camping — ходить в поход
+book (a ticket/room) — бронировать
+abroad — за границей, за границу
+city / town / village — крупный город / городок / деревня
+street / road / avenue — улица / дорога / проспект
+square — площадь
+bridge — мост
+park — парк
+building — здание
+skyscraper — небоскрёб
+block of flats — многоквартирный дом
+cottage — коттедж, загородный дом
+neighbourhood — район, окрестности
+neighbour — сосед
+traffic — дорожное движение
+traffic lights — светофор
+zebra crossing — пешеходный переход
+pavement — тротуар
+corner — угол
+crossroads — перекрёсток
+roundabout — круговое движение
+turn left / turn right — повернуть налево / направо
+go straight on — идти прямо
+opposite — напротив
+next to — рядом с
+between — между
+behind / in front of — позади / перед
+bank — банк
+post office — почта
+hospital — больница
+chemist's / pharmacy — аптека
+library — библиотека
+museum — музей
+art gallery — художественная галерея
+cinema / theatre — кинотеатр / театр
+stadium — стадион
+sports centre — спортивный центр
+swimming pool — бассейн
+station / railway station — станция / ж/д вокзал
+airport — аэропорт
+bus stop — автобусная остановка
+underground / tube / subway — метро
+coach — междугородний автобус
+ferry — паром
+motorbike / scooter — мотоцикл / скутер
+helicopter — вертолёт
+shop / store — магазин
+supermarket — супермаркет
+shopping mall / centre — торговый центр
+department store — универмаг
+market — рынок
+bakery — булочная
+butcher's — мясная лавка
+greengrocer's — овощной магазин
+florist's — цветочный магазин
+newsagent's — газетный киоск
+bookshop — книжный магазин
+toy shop — магазин игрушек
+clothes shop — магазин одежды
+shoe shop — обувной магазин
+jeweller's — ювелирный магазин
+customer — покупатель
+shop assistant — продавец
+cashier — кассир
+money — деньги
+cash — наличные
+credit card — кредитная карта
+coin / banknote — монета / банкнота
+price — цена
+receipt — чек
+change — сдача; менять
+discount / sale — скидка / распродажа
+expensive / cheap — дорогой / дешёвый
+size — размер
+try on — примерять
+fit / suit — подходить по размеру / идти (быть к лицу)
+daily routine — распорядок дня
+get dressed — одеваться
+brush teeth — чистить зубы
+have a shower / bath — принимать душ / ванну
+have breakfast/lunch/dinner — завтракать/обедать/ужинать
+go to school / come home — идти в школу / приходить домой
+do homework — делать домашнее задание
+surf the Net — сидеть в интернете
+hang out with friends — тусоваться с друзьями
+go to bed — ложиться спать
+chores — домашние дела
+make the bed — заправлять постель
+tidy the room — убираться в комнате
+vacuum / hoover — пылесосить
+dust the furniture — вытирать пыль
+mop the floor — мыть пол
+do the washing-up — мыть посуду
+do the laundry — стирать
+do the ironing — гладить
+take out the rubbish — выносить мусор
+water the plants — поливать растения
+walk the dog — выгуливать собаку
+do the shopping — ходить за покупками
+hobby — хобби
+free time / leisure — свободное время
+collect stamps/coins — коллекционировать марки/монеты
+take photos — фотографировать
+play musical instruments — играть на муз. инструментах
+guitar / piano / drums / violin — гитара / пианино / барабаны / скрипка
+board game — настольная игра
+chess — шахматы
+jigsaw puzzle — пазл
+gardening — садоводство
+knitting / sewing — вязание / шитьё
+cycling — езда на велосипеде
+rollerblading — катание на роликах
+skateboarding — катание на скейтборде
+ice skating — катание на коньках
+skiing / snowboarding — катание на лыжах / сноуборде
+gymnastics — гимнастика
+athletics — лёгкая атлетика
+martial arts — боевые искусства
+karate / judo — карате / дзюдо
+boxing / wrestling — бокс / борьба
+tennis / table tennis — теннис / настольный теннис
+badminton — бадминтон
+volleyball / basketball / football — волейбол / баскетбол / футбол
+hockey — хоккей
+swimming — плавание
+diving — дайвинг, прыжки в воду
+surfing / windsurfing — сёрфинг / виндсёрфинг
+team — команда
+player — игрок
+coach — тренер
+match / competition — матч / соревнование
+win / lose — побеждать / проигрывать
+score — счёт; забивать гол
+champion / medal — чемпион / медаль
+job / profession — работа / профессия
+doctor — врач
+nurse — медсестра
+vet — ветеринар
+dentist — стоматолог
+lawyer — юрист, адвокат
+police officer — полицейский
+firefighter — пожарный
+pilot — пилот
+flight attendant — бортпроводник
+driver — водитель
+mechanic — механик
+engineer — инженер
+architect — архитектор
+builder — строитель
+plumber — сантехник
+electrician — электрик
+carpenter — плотник
+farmer — фермер
+gardener — садовник
+chef / cook — шеф-повар / повар
+waiter / waitress — официант / официантка
+baker — пекарь
+hairdresser — парикмахер
+fashion designer — модельер
+artist — художник
+writer / author — писатель / автор
+journalist — журналист
+photographer — фотограф
+actor / actress — актёр / актриса
+singer / musician — певец / музыкант
+scientist — учёный
+astronaut — космонавт
+businessman / businesswoman — бизнесмен / бизнесвумен
+secretary — секретарь
+postman — почтальон
+celebration / festival — празднование / фестиваль
+holiday — праздник
+birthday — день рождения
+New Year's Day — Новый год
+Christmas — Рождество
+Easter — Пасха
+Halloween — Хэллоуин
+Valentine's Day — День святого Валентина
+Thanksgiving — День благодарения
+Bonfire Night — Ночь костров (в Великобритании)
+party — вечеринка
+invitation — приглашение
+guest — гость
+host — хозяин (приёма)
+decorate — украшать
+decorations — украшения
+balloons — воздушные шары
+fireworks — фейерверк
+parade — парад
+costume — карнавальный костюм
+mask — маска
+candles — свечи
+wish — желание; желать
+congratulate — поздравлять
+exchange gifts — обмениваться подарками
+traditional food — традиционная еда
+pray — молиться
+light bonfires — зажигать костры
+health — здоровье
+healthy / unhealthy — здоровый / нездоровый
+ill / sick — больной
+disease / illness — болезнь
+cold — простуда
+flu — грипп
+cough — кашель; кашлять
+sore throat — больное горло
+headache — головная боль
+toothache — зубная боль
+stomach ache — боль в животе
+earache — боль в ухе
+backache — боль в спине
+temperature / fever — температура / жар
+runny nose — насморк
+sneeze — чихать
+dizzy — испытывающий головокружение
+hurt — болеть, причинять боль
+break a leg/arm — сломать ногу/руку
+sprain an ankle — растянуть лодыжку
+cut a finger — порезать палец
+burn — обжечь(ся); ожог
+bruise — синяк
+medicine — лекарство
+pill / tablet — таблетка
+syrup — сироп
+plaster — пластырь
+bandage — бинт
+appointment — запись на приём (к врачу)
+examine — осматривать
+recover / get better — выздоравливать
+nature — природа
+environment — окружающая среда
+forest / woods — лес
+jungle / rainforest — джунгли / тропический лес
+desert — пустыня
+mountain / hill — гора / холм
+valley — долина
+plain — равнина
+island — остров
+coast / beach — побережье / пляж
+sea / ocean — море / океан
+river / lake / stream — река / озеро / ручей
+waterfall — водопад
+volcano — вулкан
+cave — пещера
+field — поле
+plant — растение; сажать
+tree — дерево
+flower — цветок
+grass — трава
+leaf / leaves — лист / листья
+branch — ветка
+root — корень
+wildlife — дикая природа
+habitat — среда обитания
+species — биологический вид
+protect — защищать
+save — спасать, беречь
+pollute / pollution — загрязнять / загрязнение
+rubbish / litter / waste — мусор / отходы
+recycle — перерабатывать
+plant trees — сажать деревья
+clean up — убирать, очищать
+media — СМИ
+newspaper — газета
+magazine — журнал
+article — статья
+headline — заголовок
+interview — интервью
+advert / advertisement — реклама
+news — новости
+weather forecast — прогноз погоды
+chat show — ток-шоу
+quiz show — викторина
+documentary — документальный фильм
+soap opera — мыльная опера, сериал
+cartoon — мультфильм
+comedy — комедия
+horror film — фильм ужасов
+thriller — триллер
+action film — боевик
+sci-fi (science fiction) — научная фантастика
+romance — мелодрама
+adventure — приключения
+fantasy — фэнтези
+detective story — детектив
+fairy tale — сказка
+novel — роман
+poem — стихотворение
+character — персонаж
+plot — сюжет
+setting — место и время действия
+review — рецензия, отзыв
+recommend — рекомендовать
+personality / character — личность / характер
+confident — уверенный в себе
+shy — застенчивый
+stubborn — упрямый
+selfish — эгоистичный
+generous — щедрый
+reliable — надёжный
+honest / dishonest — честный / нечестный
+patient / impatient — терпеливый / нетерпеливый
+sensitive — чувствительный
+sensible — разумный, благоразумный
+ambitious — амбициозный
+determined — решительный, целеустремлённый
+easy-going — лёгкий в общении
+optimistic / pessimistic — оптимистичный / пессимистичный
+sociable — общительный
+bossy — властный, любящий командовать
+jealous — ревнивый, завистливый
+moody — капризный, подверженный смене настроения
+arrogant — высокомерный
+curious — любопытный
+creative — творческий
+get on well (with) — хорошо ладить (с)
+fall out (with) — поссориться (с)
+make up (with) — помириться (с)
+argue / argument — спорить, ссориться / спор
+trust — доверять; доверие
+respect — уважать; уважение
+support — поддерживать; поддержка
+blame — винить
+apologise (for) — извиняться (за)
+forgive — прощать
+generation gap — конфликт поколений
+peer pressure — давление сверстников
+ancestor — предок
+descendant — потомок
+relative — родственник
+widow / widower — вдова / вдовец
+single / married / divorced — холост / женат (замужем) / разведён
+engaged — помолвленный
+science — наука
+technology — технологии
+invention / invent — изобретение / изобретать
+discovery / discover — открытие / открывать
+research — исследование
+experiment — эксперимент
+laboratory (lab) — лаборатория
+equipment — оборудование
+device / gadget — устройство / гаджет
+breakthrough — научный прорыв
+artificial intelligence (AI) — искусственный интеллект
+robot / robotics — робот / робототехника
+virtual reality (VR) — виртуальная реальность
+software / hardware — программное обеспечение / аппаратное обеспечение
+screen / monitor — экран / монитор
+keyboard / mouse — клавиатура / мышь
+printer / scanner — принтер / сканер
+laptop / tablet — ноутбук / планшет
+smartphone — смартфон
+charger — зарядное устройство
+battery — батарея, аккумулятор
+Internet / web — интернет / сеть
+website / webpage — веб-сайт / веб-страница
+search engine — поисковая система
+browser — браузер
+social network / social media — социальная сеть / соцсети
+account — аккаунт, учётная запись
+password — пароль
+username — имя пользователя
+link — ссылка
+download / upload — скачать / загрузить (в сеть)
+install / delete — установить / удалить
+update — обновить; обновление
+crash / freeze — сломаться, вылететь / зависнуть
+virus / malware — вирус / вредоносное ПО
+hacker — хакер
+cyberbullying — кибербуллинг
+addiction — зависимость
+global issues — глобальные проблемы
+climate change — изменение климата
+global warming — глобальное потепление
+greenhouse effect — парниковый эффект
+ozone layer — озоновый слой
+acid rain — кислотный дождь
+deforestation — вырубка лесов
+endangered species — вымирающие виды
+extinct / extinction — вымерший / вымирание
+poaching — браконьерство
+air / water / soil pollution — загрязнение воздуха / воды / почвы
+toxic waste — токсичные отходы
+exhaust fumes — выхлопные газы
+oil spill — разлив нефти
+renewable energy — возобновляемая энергия
+solar / wind power — солнечная / ветровая энергия
+fossil fuels — ископаемое топливо
+natural disaster — стихийное бедствие
+earthquake — землетрясение
+flood — наводнение
+drought — засуха
+hurricane / tornado — ураган / торнадо
+tsunami — цунами
+avalanche — лавина
+volcanic eruption — извержение вулкана
+famine / starvation — массовый голод / голодание
+poverty — бедность
+homelessness — бездомность
+unemployment — безработица
+war / conflict — война / конфликт
+charity — благотворительность
+volunteer — волонтёр; работать волонтёром
+donate — жертвовать (деньги, вещи)
+raise money — собирать средства
+education — образование
+nursery school / kindergarten — детский сад
+primary school — начальная школа
+secondary school — средняя школа
+high school — старшая школа
+boarding school — школа-интернат
+state / private school — государственная / частная школа
+university / college — университет / колледж
+degree — учёная степень, диплом
+certificate — сертификат, аттестат
+qualification — квалификация
+curriculum — учебная программа
+exam / examination — экзамен
+pass / fail (an exam) — сдать / провалить (экзамен)
+revise — повторять (материал)
+cheat — списывать, жульничать
+graduate (from) — окончить (вуз)
+scholarship — стипендия
+career — карьера
+apply for a job — подавать заявление о приёме на работу
+application form — анкета, бланк заявления
+CV (Curriculum Vitae) / resume — резюме
+job interview — собеседование
+experience — опыт
+skills — навыки
+employ / employer / employee — нанимать / работодатель / сотрудник
+colleague — коллега
+full-time / part-time — полная занятость / неполный рабочий день
+shift — смена (рабочая)
+overtime — сверхурочная работа
+salary — оклад, зарплата (ежемесячная)
+wage — заработная плата (почасовая/недельная)
+earn — зарабатывать
+promote / promotion — повышать в должности / повышение
+retire / retirement — выходить на пенсию / пенсия
+resign — увольняться по собственному желанию
+sack / fire — увольнять
+afford — позволить себе (по средствам)
+save up — копить
+spend / waste — тратить / тратить впустую
+borrow / lend — брать взаймы / давать взаймы
+owe — быть должным
+debt — долг
+budget — бюджет
+currency — валюта
+culture — культура
+heritage — наследие
+art — искусство
+fine arts — изобразительное искусство
+painting — картина, живопись
+portrait — портрет
+landscape — пейзаж
+still life — натюрморт
+abstract art — абстрактное искусство
+sculpture — скульптура
+statue — статуя
+exhibition — выставка
+masterpiece — шедевр
+graffiti — граффити
+architecture — архитектура
+literature — литература
+fiction / non-fiction — художественная / документальная литература
+biography / autobiography — биография / автобиография
+playwright — драматург
+poet — поэт
+chapter — глава
+bestseller — бестселлер
+publish — публиковать
+theatre — театр
+stage — сцена
+audience — зрители, аудитория
+performance — представление, спектакль
+rehearsal — репетиция
+cast — актёрский состав
+director — режиссёр
+script — сценарий
+soundtrack — саундтрек
+special effects — спецэффекты
+box office — театральная/кинокасса
+hit / flop — хит, успех / провал
+nutrition — питание
+diet — рацион питания; диета
+balanced diet — сбалансированное питание
+nutritious — питательный
+calories — калории
+vitamins / minerals — витамины / минералы
+protein / carbohydrates / fats — белки / углеводы / жиры
+fibre — клетчатка
+organic food — органическая еда
+junk food — вредная еда
+fast food — фастфуд
+takeaway — еда на вынос
+vegetarian / vegan — вегетарианец / веган
+allergy / allergic (to) — аллергия / имеющий аллергию (на)
+food poisoning — пищевое отравление
+ingredient — ингредиент
+recipe — рецепт
+boil — варить, кипятить
+fry — жарить
+bake — печь, запекать
+roast — запекать (мясо, овощи)
+grill — готовить на гриле
+steam — готовить на пару
+chop / slice — нарезать кусочками / ломтиками
+peel — чистить (от кожуры)
+grate — тереть на тёрке
+mix / stir — смешивать / помешивать
+pour — наливать
+melt — таять, растапливать
+flavour / taste — вкус
+spicy / hot — острый
+sour — кислый
+bitter — горький
+salty — солёный
+sweet — сладкий
+raw — сырой
+stale — чёрствый, несвежий
+rotten — гнилой
+keep fit — поддерживать форму
+work out — тренироваться
+lifestyle — образ жизни
+stress — стресс
+relax — расслабляться
+crime — преступление
+criminal — преступник
+law — закон
+illegal — незаконный
+thief / theft — вор / кража
+burglar / burglary — взломщик / кража со взломом
+robber / robbery — грабитель / ограбление
+shoplifter / shoplifting — магазинный вор / кража в магазине
+pickpocket — карманник
+mugger / mugging — уличный грабитель / уличный грабёж
+vandal / vandalism — вандал / вандализм
+murder / murderer — убийство / убийца
+fraud — мошенничество
+smuggling — контрабанда
+suspect — подозреваемый
+witness — свидетель
+victim — жертва
+evidence / clue — доказательство / улика
+arrest — арестовывать; арест
+investigate — расследовать
+court — суд
+judge — судья
+jury — присяжные
+guilty / innocent — виновный / невиновный
+sentence — приговор; приговаривать
+fine — штраф; штрафовать
+prison / jail — тюрьма
+punishment — наказание
+warning — предупреждение
+safety / security — безопасность
+communication — общение, связь
+gesture — жест
+body language — язык тела
+facial expression — выражение лица
+eye contact — зрительный контакт
+sign language — язык жестов
+native speaker — носитель языка
+fluent — беглый (о речи)
+accent / dialect — акцент / диалект
+translate / interpret — переводить (письменно / устно)
+misunderstand — неправильно понять
+destination — пункт назначения
+accommodation — жильё, размещение
+all-inclusive — «всё включено»
+self-catering — с самостоятельным питанием
+full board / half board — полный пансион / полупансион
+youth hostel — молодёжный хостел
+delay — задержка; задерживать
+cancel — отменять
+departure / arrival — отправление / прибытие
+boarding pass — посадочный талон
+check-in desk — стойка регистрации
+customs — таможня
+passport control — паспортный контроль
+hand luggage — ручная кладь
+cruise — круиз
+eco-tourism — экотуризм
+breathtaking — захватывающий дух
+picturesque — живописный
+crowded — переполненный людьми
+remote — отдалённый
+break down — сломаться (о технике); расплакаться
+break into — вломиться (в дом)
+break out — разразиться (о войне, пожаре)
+bring up — воспитывать (детей)
+carry on — продолжать
+come across — случайно наткнуться, встретить
+come up with — придумать (идею, план)
+cut down on — сократить потребление чего-либо
+end up — оказаться в итоге
+fall out with — поссориться с кем-либо
+find out — выяснить, узнать
+get along / get on with — ладить с кем-либо
+get over — оправиться (от болезни, шока)
+give away — отдать бесплатно; выдать секрет
+give up — сдаться; бросить (привычку)
+go off — испортиться (о еде); прозвенеть (о будильнике)
+go on — продолжаться; происходить
+grow up — вырасти, повзрослеть
+hand in — сдать (работу, тетрадь)
+hang out — проводить время, тусоваться
+keep up with — не отставать от
+look after — присматривать, заботиться
+look forward to — с нетерпением ждать
+look up — искать (слово в словаре, информацию)
+make up — выдумать; помириться; накраситься
+pass away — скончаться
+pick up — поднять; заехать за кем-то; подхватить (язык/простуду)
+put off — отложить на потом
+put on — надеть; набрать вес
+put out — потушить (огонь)
+put up with — мириться, терпеть
+run out of — исчерпать запасы, закончиться
+set off / set out — отправиться в путь
+take after — пойти в кого-то (характером/внешностью)
+take off — взлететь; снять (одежду)
+take up — заняться (хобби, спортом)
+turn down — убавить (звук); отклонить (предложение)
+turn into — превратиться в
+turn up — прибавить (звук); неожиданно появиться
